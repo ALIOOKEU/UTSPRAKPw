@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rasa Nusantara - Restoran Masakan Indonesia</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-utensils"></i> Rasa Nusantara
+      </a>
+      <button class="menu-toggle" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-fire"></i> Authentic Indonesian Cuisine</span>
+        <h1>Nikmati Cita Rasa <span>Nusantara</span> yang Autentik</h1>
+        <p>Sajian masakan Indonesia terbaik dari resep tradisional turun-temurun, disajikan dengan sentuhan modern.</p>
+        <div class="btn-group">
+          <a href="menu.html" class="btn btn-primary"><i class="fa-solid fa-book-open"></i> Lihat Menu</a>
+          <a href="#reservasi" class="btn btn-outline"><i class="fa-solid fa-calendar-check"></i> Reservasi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <span class="subtitle">Kenapa Kami</span>
+        <h2>Pengalaman Kuliner Terbaik</h2>
+        <p>Kami menghadirkan pengalaman makan yang tak terlupakan dengan bahan-bahan segar dan resep autentik</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon"><i class="fa-solid fa-leaf"></i></div>
+          <h3>Bahan Segar</h3>
+          <p>Semua bahan dipilih langsung dari pasar tradisional setiap pagi untuk menjamin kesegaran.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon"><i class="fa-solid fa-mortar-pestle"></i></div>
+          <h3>Resep Tradisional</h3>
+          <p>Resep turun-temurun dari berbagai daerah di Indonesia yang dijaga keasliannya.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h3>Chef Berpengalaman</h3>
+          <p>Tim chef profesional dengan pengalaman lebih dari 15 tahun di dunia kuliner Nusantara.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon"><i class="fa-solid fa-clock"></i></div>
+          <h3>Pelayanan Cepat</h3>
+          <p>Pesanan disajikan dengan cepat tanpa mengurangi kualitas dan cita rasa masakan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== POPULAR MENU ========== -->
+  <section style="background: var(--white);">
+    <div class="container">
+      <div class="section-title">
+        <span class="subtitle">Menu Favorit</span>
+        <h2>Hidangan Terpopuler</h2>
+        <p>Menu andalan yang paling disukai para pelanggan setia kami</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.pexels.com/photos/2313686/pexels-photo-2313686.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Rendang Daging">
+          </div>
+          <div class="menu-card-info">
+            <h3>Rendang Daging Sapi</h3>
+            <p>Daging sapi pilihan dimasak dengan bumbu rempah khas Minang hingga empuk dan meresap.</p>
+            <div class="menu-card-price">
+              <span class="price">Rp 65.000</span>
+              <span class="badge badge-best"><i class="fa-solid fa-trophy"></i> Best Seller</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.pexels.com/photos/2673353/pexels-photo-2673353.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Nasi Goreng">
+          </div>
+          <div class="menu-card-info">
+            <h3>Nasi Goreng Spesial</h3>
+            <p>Nasi goreng dengan telur, ayam, udang, dan sayuran segar dilengkapi kerupuk.</p>
+            <div class="menu-card-price">
+              <span class="price">Rp 45.000</span>
+              <span class="badge badge-spicy"><i class="fa-solid fa-pepper-hot"></i> Pedas</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="https://images.pexels.com/photos/12737919/pexels-photo-12737919.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" alt="Soto Ayam">
+          </div>
+          <div class="menu-card-info">
+            <h3>Soto Ayam Lamongan</h3>
+            <p>Kuah kuning gurih dengan ayam suwir, telur, bihun, dan sambal khas Lamongan.</p>
+            <div class="menu-card-price">
+              <span class="price">Rp 38.000</span>
+              <span class="badge badge-new"><i class="fa-solid fa-sparkles"></i> Baru</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="menu.html" class="btn btn-primary"><i class="fa-solid fa-arrow-right"></i> Lihat Semua Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT PREVIEW ========== -->
+  <section>
+    <div class="container">
+      <div class="about-preview">
+        <div class="about-img">
+          <img src="https://images.pexels.com/photos/3338681/pexels-photo-3338681.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop" alt="Rasa Nusantara Restaurant">
+        </div>
+        <div class="about-text">
+          <span class="subtitle" style="color: var(--gold); letter-spacing: 3px; text-transform: uppercase; font-weight: 600; font-size: 0.9rem;">Tentang Kami</span>
+          <h2>Perjalanan Cita Rasa <span>Nusantara</span> Sejak 2010</h2>
+          <p>Rasa Nusantara hadir untuk mengangkat kekayaan kuliner Indonesia ke panggung yang lebih luas. Kami percaya bahwa setiap hidangan memiliki cerita dan budaya yang layak dinikmati.</p>
+          <p>Dengan bahan-bahan segar pilihan dan resep autentik dari berbagai daerah, kami menyajikan cita rasa yang membawa Anda menjelajahi Nusantara.</p>
+          <div class="about-stats">
+            <div class="about-stat">
+              <h3>15+</h3>
+              <p>Tahun Pengalaman</p>
+            </div>
+            <div class="about-stat">
+              <h3>50+</h3>
+              <p>Menu Pilihan</p>
+            </div>
+            <div class="about-stat">
+              <h3>10K+</h3>
+              <p>Pelanggan Puas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STATS ========== -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3>15+</h3>
+          <p>Tahun Pengalaman</p>
+        </div>
+        <div class="stat-item">
+          <h3>50+</h3>
+          <p>Menu Autentik</p>
+        </div>
+        <div class="stat-item">
+          <h3>10K+</h3>
+          <p>Pelanggan Puas</p>
+        </div>
+        <div class="stat-item">
+          <h3>4.8</h3>
+          <p>Rating Google</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section style="background: var(--white);">
+    <div class="container">
+      <div class="section-title">
+        <span class="subtitle">Testimoni</span>
+        <h2>Kata Pelanggan Kami</h2>
+        <p>Pengalaman nyata dari para pelanggan yang sudah menikmati hidangan kami</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Rendangnya luar biasa! Rasa rempahnya meresap sempurna ke daging. Seperti makan di rumah nenek di Padang."</p>
+          <div class="testimonial-author">
+            <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="Sarah">
+            <div>
+              <h4>Sarah Putri</h4>
+              <span>Food Blogger</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Nasi goreng spesialnya juara! Porsi besar, rasa mantap, dan pelayanannya ramah. Pasti balik lagi."</p>
+          <div class="testimonial-author">
+            <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="Budi">
+            <div>
+              <h4>Budi Santoso</h4>
+              <span>Pecinta Kuliner</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <p>"Tempatnya cozy, makanannya enak, dan harganya worth it banget. Cocok untuk makan bareng keluarga."</p>
+          <div class="testimonial-author">
+            <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="Anita">
+            <div>
+              <h4>Anita Dewi</h4>
+              <span>Pelanggan Setia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta" id="reservasi">
+    <div class="container">
+      <h2>Reservasi <span>Meja Anda</span> Sekarang</h2>
+      <p>Hubungi kami untuk reservasi tempat dan nikmati pengalaman kuliner Nusantara yang tak terlupakan</p>
+      <div class="btn-group">
+        <a href="https://wa.me/6281234567890" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="tel:02112345678" class="btn btn-outline"><i class="fa-solid fa-phone"></i> (021) 1234-5678</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <i class="fa-solid fa-utensils"></i> Rasa Nusantara
+          </a>
+          <p>Menghadirkan kekayaan kuliner Indonesia dengan bahan segar dan resep autentik dari berbagai daerah Nusantara.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Jam Buka</h4>
+          <ul>
+            <li><a href="#">Senin - Jumat: 10.00 - 22.00</a></li>
+            <li><a href="#">Sabtu - Minggu: 09.00 - 23.00</a></li>
+            <li><a href="#">Hari Libur: 09.00 - 22.00</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Kontak</h4>
+          <p><i class="fa-solid fa-location-dot"></i> Jl. Merdeka No. 42, Jakarta Pusat</p>
+          <p><i class="fa-solid fa-phone"></i> (021) 1234-5678</p>
+          <p><i class="fa-solid fa-envelope"></i> info@rasanusantara.id</p>
+          <p><i class="fa-brands fa-whatsapp"></i> +62 812-3456-7890</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Rasa Nusantara. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav-menu').classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>
